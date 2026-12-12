@@ -63,3 +63,9 @@ metadata:
 接手旧账户、PMax集中、商品很多却缺少选品证据、DSA探索后回到商品分层时，读取 [账户重构](references/account-restructuring.md) 与 [页面池和动态搜索诊断](references/dynamic-search-controls.md)，按需使用 [重构工作表](assets/restructuring-workpad.md)。先识别需求角色、当前可用能力与过渡风险；历史聊天不是当前账户快照。不要把跑满预算、固定等待天数或某一种系列占比当成验收。
 
 核查接手后的更改历史、还原配置有效区间或比较重构前后时，读取 [操作历史复核](references/change-history-review.md)，使用 [历史复核表](assets/history-review.md)。先固定只读动作和覆盖，再连接事件、配置时点与表现；不以当前状态代替历史状态。
+
+## 按需核查实务依据
+
+遇到商品接口、离线线索或目标出价争议，查工具箱根目录的 docs/field-guide/paid.md。先识别供应商、接口版本、事件日期、目标与实际资格。输出重复、未匹配及待判的数量。禁止据单个教程调整预算。
+
+项目安装时从 .fde/toolbox-lock.json 的 bundle_root 定位上述文档。仅有单个技能副本时，保留待核验项，不假设参考包已经安装。

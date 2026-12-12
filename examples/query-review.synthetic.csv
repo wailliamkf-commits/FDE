@@ -1,0 +1,6 @@
+date,country,device,query,page,clicks,impressions,position
+2026-09-01,gbr,MOBILE,custom gasket supplier,https://example.invalid/gaskets,0,90,6
+2026-09-02,gbr,MOBILE,custom gasket supplier,https://example.invalid/gaskets,0,10,26
+2026-09-02,gbr,MOBILE,custom gasket supplier,https://example.invalid/guide,1,25,12
+2026-09-02,gbr,DESKTOP,custom gasket supplier,https://example.invalid/guide,0,1,30
+2026-09-02,nld,MOBILE,custom gasket supplier,https://example.invalid/gaskets,1,10,7

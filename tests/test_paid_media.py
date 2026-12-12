@@ -108,6 +108,13 @@ class PaidMediaPackagingTests(unittest.TestCase):
         self.assertEqual(len(paths), len(set(paths)))
         for entry in provenance["files"]:
             content = (ROOT / entry["path"]).read_text()
+            if entry["path"].endswith("/SKILL.md"):
+                guidance = entry["field_guide_appendix"]
+                marker = "\n## 按需核查实务依据\n"
+                self.assertEqual(guidance["marker"], marker)
+                self.assertEqual(content.count(marker), 1)
+                content, tail = content.split(marker)
+                self.assertEqual(hashlib.sha256((marker + tail).encode()).hexdigest(), guidance["sha256"])
             appendix = entry.get("local_appendix")
             if appendix:
                 self.assertEqual(appendix["version"], ADS["google-ads-diagnostics"])

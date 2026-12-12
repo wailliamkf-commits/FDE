@@ -32,3 +32,9 @@ description: Check a completed artifact against frozen acceptance and real evide
 
 输出：独立 QA、缺陷与重现、发布建议、未被验证的事项。
 停止条件：证据缺失或过期；目标环境不可达；执行与审批主体混淆。
+
+## 按需核查实务依据
+
+复核商业方法时，查工具箱根目录的 docs/field-guide/README.md，独立重算一个分母，找出相反场景并核查平台变更生效日。合成样本只能证明流程按预期工作。
+
+项目安装时从 .fde/toolbox-lock.json 的 bundle_root 定位上述文档。仅有单个技能副本时，保留待核验项，不假设参考包已经安装。
