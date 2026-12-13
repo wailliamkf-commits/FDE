@@ -2,7 +2,7 @@
   "schema_version": 1,
   "type": "toolbox_catalog_not_host_config",
   "name": "fde-delivery-toolbox",
-  "version": "0.1.13",
+  "version": "0.1.14",
   "reference_packs": [
     {
       "name": "fde-case-delivery-foundation",
@@ -20,6 +20,15 @@
       "type": "reference_pack",
       "path": "docs/media-intake/README.md",
       "source_index": "docs/media-intake/sources.json",
+      "native_skill": false
+    },
+    {
+      "name": "fde-field-guide",
+      "display_name": "搜索、投流、建站与外贸实务手册",
+      "content_version": "0.1.0",
+      "type": "reference_pack",
+      "path": "docs/field-guide/README.md",
+      "source_index": "docs/field-guide/index.json",
       "native_skill": false
     }
   ],

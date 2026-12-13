@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "integrated_on": "2026-09-12",
-  "toolbox_version": "0.1.13",
+  "toolbox_version": "0.1.14",
   "base_commit": "61276ca7ce80d8d43ce932ae2d68a6dfe209e9ae",
   "history_complete": false,
   "original_sources_retained_outside_repository": true,
@@ -33,6 +33,10 @@
         "version": "2.2.0",
         "marker": "\n## 账户接手与结构重建\n",
         "sha256": "f24f7b39cbe7a7c206ccb4037363e32d13f5ef7fe38aeee30b9435f6cc9d7a1f"
+      },
+      "field_guide_appendix": {
+        "marker": "\n## 按需核查实务依据\n",
+        "sha256": "3b73dc45e08d7b3ba18b792bff9aba74a08f51a2db293d17f8d61c37b7a83bb7"
       }
     },
     {
@@ -131,7 +135,11 @@
       "original_path": "skills/meta-ads-diagnostics/SKILL.md",
       "path": "skills/meta-ads-diagnostics/SKILL.md",
       "original_sha256": "cfb52e6e28419ccd3b83a2e7aba05eb117ef5a7f80abf4d851ef82e1db6a34c9",
-      "edits": "replace provisional classification line"
+      "edits": "replace provisional classification line",
+      "field_guide_appendix": {
+        "marker": "\n## 按需核查实务依据\n",
+        "sha256": "7886e1ea6d5ef7cd49065ab9a0362854af3b926162a3c053dc8464283126b015"
+      }
     },
     {
       "source": "meta",

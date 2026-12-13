@@ -1,0 +1,244 @@
+{
+  "checked_on": "2026-12-13",
+  "native_skill": false,
+  "production_executor": false,
+  "routes": [
+    {
+      "id": "F01",
+      "topic": "需求与选词",
+      "question": "工具报零，还要做吗",
+      "path": "queries.md",
+      "skills": [
+        "fde-brand-growth"
+      ],
+      "receipt": "客户原话、市场、用途、现有页、可验证的选择条件",
+      "stop": "只有工具分，无真实问题时先访谈"
+    },
+    {
+      "id": "F02",
+      "topic": "写作与内链",
+      "question": "新增一页还是改旧文",
+      "path": "queries.md",
+      "skills": [
+        "fde-brand-site"
+      ],
+      "receipt": "主要意图、独有证据、来路和去向、更新前后对照",
+      "stop": "只换同义词、日期或堆数量时退稿"
+    },
+    {
+      "id": "F03",
+      "topic": "技术与索引",
+      "question": "页面可打开却搜不到",
+      "path": "search.md",
+      "skills": [
+        "fde-brand-site"
+      ],
+      "receipt": "响应、渲染、指令、规范网址、索引版本与检查日",
+      "stop": "实时测试通过也要等索引证据"
+    },
+    {
+      "id": "F04",
+      "topic": "测量与归因",
+      "question": "两份报表为什么对不上",
+      "path": "paid.md",
+      "skills": [
+        "fde-brand-growth"
+      ],
+      "receipt": "对象与日期口径、去重键、未匹配和待判数",
+      "stop": "分母或成熟周期不同先拆开"
+    },
+    {
+      "id": "F05",
+      "topic": "生成式搜索",
+      "question": "被引用、被推荐、有会话怎么分",
+      "path": "search.md",
+      "skills": [
+        "fde-brand-site"
+      ],
+      "receipt": "引擎、日期、问题组、有效样本、引用与事实错误",
+      "stop": "工具估值不能填真实询盘"
+    },
+    {
+      "id": "F06",
+      "topic": "引荐与社区",
+      "question": "哪类合作值得争取",
+      "path": "search.md",
+      "skills": [
+        "fde-brand-growth"
+      ],
+      "receipt": "受众重合、原创证据、利益关系和真实引荐",
+      "stop": "买排名链接、假评价或隐瞒赞助则停止"
+    },
+    {
+      "id": "F07",
+      "topic": "建站与商品",
+      "question": "买家能选对版本吗",
+      "path": "commerce.md",
+      "skills": [
+        "fde-brand-site"
+      ],
+      "receipt": "手机路径、变体、落地网址、证据、可见报价与目录对照",
+      "stop": "变体错配先纠正，不扩大投放"
+    },
+    {
+      "id": "F08",
+      "topic": "广告与素材",
+      "question": "先换素材还是加预算",
+      "path": "paid.md",
+      "skills": [
+        "meta-ads-diagnostics",
+        "google-ads-diagnostics"
+      ],
+      "receipt": "素材假设、同条件对照、去重事件、合格成本和止损额",
+      "stop": "追踪不通或成本上限未知时停止扩量"
+    },
+    {
+      "id": "F09",
+      "topic": "转化与留存",
+      "question": "有点击却没有订单",
+      "path": "commerce.md",
+      "skills": [
+        "fde-brand-growth"
+      ],
+      "receipt": "第一处断点、成功与失败样本、退出和复购记录",
+      "stop": "发送前未核用途和对象则只写草稿"
+    },
+    {
+      "id": "F10",
+      "topic": "外贸与履约",
+      "question": "有询价却未成交",
+      "path": "commerce.md",
+      "skills": [
+        "fde-brand-growth"
+      ],
+      "receipt": "报价版次、条款、样品、成熟商机与流失原因",
+      "stop": "无履约依据不承诺到货"
+    },
+    {
+      "id": "F11",
+      "topic": "经营与渠道",
+      "question": "经销商补货能否算增长",
+      "path": "commerce.md",
+      "skills": [
+        "fde-brand-growth"
+      ],
+      "receipt": "进货、实销、库存龄、净贡献与服务响应",
+      "stop": "无终端证据不扩大独家范围"
+    },
+    {
+      "id": "F12",
+      "topic": "AI工作流与工具",
+      "question": "课程与现行资料相反",
+      "path": "commerce.md",
+      "skills": [
+        "fde-eval-release"
+      ],
+      "receipt": "原主张、同口径反证、有效日期、审核人和撤回条件",
+      "stop": "缺证据的数字和产品承诺不得自动填入"
+    }
+  ],
+  "references": {
+    "queries.md": [
+      "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+      "https://developers.google.com/webmaster-tools/v1/searchanalytics/query",
+      "https://developers.google.com/webmaster-tools/v1/how-tos/all-your-data",
+      "https://developers.google.com/search/docs/appearance/title-link",
+      "https://developers.google.com/search/docs/appearance/snippet",
+      "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+    ],
+    "search.md": [
+      "https://support.google.com/webmasters/answer/12919797",
+      "https://developers.google.com/webmaster-tools/v1/how-tos/all-your-data",
+      "https://support.google.com/webmasters/answer/17010575?hl=en",
+      "https://support.google.com/webmasters/answer/7042828?hl=en",
+      "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+      "https://developers.google.com/search/docs/crawling-indexing/links-crawlable",
+      "https://developers.google.com/search/docs/essentials/technical",
+      "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+      "https://developers.google.com/search/blog/2026/03/crawler-blog-post",
+      "https://support.google.com/webmasters/answer/9012289?hl=en",
+      "https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site",
+      "https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl",
+      "https://developers.google.com/search/blog/2023/06/sitemaps-lastmod-ping",
+      "https://developers.google.com/search/apis/indexing-api/v3/quickstart",
+      "https://www.indexnow.org/documentation",
+      "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+      "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+      "https://developers.google.com/search/docs/crawling-indexing/block-indexing",
+      "https://developers.google.com/crawling/docs/faceted-navigation",
+      "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading",
+      "https://developers.google.com/search/docs/specialty/international/localized-versions",
+      "https://developers.google.com/search/docs/appearance/title-link",
+      "https://developers.google.com/search/docs/appearance/snippet",
+      "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+      "https://developers.google.com/search/docs/appearance/structured-data/product",
+      "https://developers.google.com/search/docs/appearance/structured-data/product-snippet",
+      "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing",
+      "https://developers.google.com/search/docs/appearance/structured-data/product-variants",
+      "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+      "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "https://developers.google.com/speed/docs/insights/v5/about",
+      "https://web.dev/articles/vitals",
+      "https://developers.google.com/search/docs/appearance/page-experience",
+      "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "https://support.google.com/webmasters/answer/16908024?hl=en",
+      "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag",
+      "https://developers.openai.com/api/docs/bots/",
+      "https://help.openai.com/en/articles/11128490-shopping-with-chatgpt-search",
+      "https://support.google.com/webmasters/answer/16984139?hl=en",
+      "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/",
+      "https://support.google.com/analytics/answer/9756891?hl=en",
+      "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+      "https://developers.google.com/search/docs/essentials/spam-policies",
+      "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links",
+      "https://support.google.com/webmasters/answer/2648487?hl=en",
+      "https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history",
+      "https://developers.google.com/search/docs/appearance/core-updates"
+    ],
+    "commerce.md": [
+      "https://developers.google.com/search/docs/appearance/structured-data/product-variants",
+      "https://help.shopify.com/en/manual/international/languages",
+      "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+      "https://trade.ec.europa.eu/access-to-markets/en/home",
+      "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/",
+      "https://support.reddithelp.com/hc/en-us/articles/360043504051-Spam",
+      "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers"
+    ],
+    "paid.md": [
+      "https://developers.google.com/search/help/site-position-in-search-faq",
+      "https://developers.google.com/analytics/devguides/collection/ga4/reference/events",
+      "https://support.google.com/analytics/answer/12313109",
+      "https://developers.google.com/tag-platform/security/concepts/consent-mode",
+      "https://help.shopify.com/en/manual/promoting-marketing/analyze-marketing/meta-data-sharing",
+      "https://support.google.com/analytics/answer/11242870",
+      "https://support.google.com/analytics/answer/10737381",
+      "https://support.google.com/analytics/answer/7667196",
+      "https://support.google.com/analytics/answer/10104470",
+      "https://support.google.com/google-ads/answer/11461796",
+      "https://support.google.com/google-ads/answer/7686447",
+      "https://developers.google.com/google-ads/api/samples/upload-offline-conversion",
+      "https://support.google.com/google-ads/answer/15713840",
+      "https://support.google.com/google-ads/answer/2472708",
+      "https://support.google.com/google-ads/answer/9342105",
+      "https://support.google.com/google-ads/answer/2453972",
+      "https://support.google.com/google-ads/answer/7103314",
+      "https://support.google.com/google-ads/answer/7684791",
+      "https://support.google.com/google-ads/answer/10195720",
+      "https://support.google.com/google-ads/answer/6268637",
+      "https://support.google.com/google-ads/answer/17061251",
+      "https://support.google.com/google-ads/answer/10487143",
+      "https://support.google.com/google-ads/answer/16279166",
+      "https://support.google.com/google-ads/answer/14337539",
+      "https://support.google.com/merchants/answer/12160471",
+      "https://developers.google.com/shopping-content/guides/deprecation-and-sunset",
+      "https://developers.google.com/merchant/api/support/get-help",
+      "https://developers.google.com/merchant/api/guides/compatibility/products",
+      "https://developers.facebook.com/documentation/ads-commerce/conversions-api/deduplicate-pixel-and-server-events",
+      "https://about.fb.com/br/news/2026/03/simplificando-a-mensuracao-de-anuncios-para-um-mundo-social-first/",
+      "https://secure.facebook.com/business/ads/meta-advantage-plus/budget",
+      "https://secure.facebook.com/business/measurement/ab-testing"
+    ]
+  }
+}

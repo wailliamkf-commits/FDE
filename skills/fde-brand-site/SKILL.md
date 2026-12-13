@@ -32,3 +32,9 @@ metadata:
 需要当前标准/源出处时读取[官方依据](references/sources.md)并实时复核；其中阈值是参考，不是平台排名承诺。需要演练时使用[合成场景](assets/forward-cases.md)，其数据不可当作客户事实。
 
 与现有工具箱配合：增长约束交给可用的fde-brand-growth；访问问题用fde-connector-preflight；发布审查用fde-eval-release。未安装它们不阻塞本技能按参考文件工作，也不自动安装。
+
+## 按需核查实务依据
+
+处理页面冲突、AI 可见性或多语种故障，查工具箱根目录的 docs/field-guide/search.md 与 queries.md。先给出查询、地区、设备和网址检查结果，保留意图不同的多页反例。商品与询价按 commerce.md 回查所选变体和实际受理记录。
+
+项目安装时从 .fde/toolbox-lock.json 的 bundle_root 定位上述文档。仅有单个技能副本时，保留待核验项，不假设参考包已经安装。
