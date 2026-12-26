@@ -1,8 +1,8 @@
 ---
 name: fde-brand-growth
-description: Analyze brand acquisition quality, intent-to-page funnels, market validation, and repeatable growth across channels. Use for a brand growth review, launch experiment, scaling decision, or asset and resilience plan; not for standalone ad copy or live campaign execution.
+description: Analyze brand acquisition quality, intent-to-page funnels, market validation, first-order contribution and scaling decisions. Diagnose cross-border B2B inquiries, stalled quotes, sample-to-order conversion and distributor reorders. Use for growth reviews, launch experiments and asset or resilience plans. Excludes standalone ad copy, live campaigns and outreach.
 metadata:
-  version: "0.3.1"
+  version: "0.4.0"
   category: "growth/strategy"
 ---
 
@@ -23,6 +23,14 @@ metadata:
 4. **选择对应分支。** 页面/商品问题读 [页面与商品](references/intent-page.md)；新增渠道、放量、季节性或归因争议读 [实验与预算](references/experiments.md)；长期流量和抗风险读 [资产与治理](references/assets.md)。批量排序、旧品清退与责任追踪读 [经营治理](references/operating-governance.md)；突发异常、季节与日周月监控读 [监控反馈](references/monitoring-feedback.md)。新市场、竞品借鉴或用户需求研究读 [市场与需求研究](references/market-demand-research.md)；广告—SEO交接、活动承诺、移动端与定制询盘读 [搜索与网站协作](references/search-site-collaboration.md)，使用 [研究到行动](assets/research-to-action.md)。只读取与本次决策有关的分支。
 5. **给出可执行成果。** 使用 [复盘与行动模板](assets/review.md)，每项写具体对象、证据、假设、责任角色、成本/时间上限、验收与回滚条件。补数写平台、报告、字段、日期、筛选、用途；最新后台路径按当时官方文档/可见界面核对。每次先完成最能改变决策的一项实验，不强制填写全部维度。
 6. **核验并交接。** 分清观察结果、归因结果和增量证明。对符合 [离线输入约定](references/offline-audit.md) 的规范化单组快照，先将工作目录设为本Skill目录，再运行 `python3 -I -B scripts/audit_snapshot.py INPUT.json`（输入使用项目中的绝对路径），输出只做口径门禁和描述计算。检查 [来源案例与反例](references/case-lessons.md) 的相关失败模式。证据状态使用 `OBSERVED / REPORTED / HYPOTHESIS / UNKNOWN / SYNTHETIC`；决策状态使用 `NEEDS_DATA / TEST / SCALE_CANDIDATE / HOLD`；测试通过不等于业务达标。
+
+## 跨境获客成本
+
+当用户问首单是否亏损、询盘变便宜能否扩量时，按[首单贡献与待判询盘](references/acquisition-cost.md)分开核算零售和批发。可用本技能 `scripts/review_acquisition.py` 离线复算。给出已知结果、能让判断反转的条件和下一项要核的记录。归属不明或退货未结清时暂停相关判断。
+
+## 独立站外贸询盘
+
+收到询价后，若买方已有供应商、报价后沉默、寄样未转试单，或经销商要求扩大合作，读[从询价到试单](references/b2b-rfq.md)。按采购项目找最后一项买方已确认的动作，交付能改变下一步判断的证据、追问草稿和复核条件。区分销售未接手、买方待评审和明确失单。仅在有页面证据时才建议改站。
 
 ## 按需调用渠道专项
 

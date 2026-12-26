@@ -1,8 +1,8 @@
 ---
 name: google-ads-diagnostics
-description: Diagnose Google Ads traffic quality, ad-to-page fit, landing-page content and purchase or qualified-lead friction from account exports, spreadsheets, embedded screenshots and site evidence. Use for Search, Shopping, Performance Max and Demand Gen reviews that must identify required data, retrieval locations and testable optimization tasks.
+description: Diagnose Google Ads traffic quality, ad-to-page fit, landing-page content and purchase or qualified-lead friction from account exports, spreadsheets, embedded screenshots and site evidence. Use for Search, Shopping, Performance Max and Demand Gen reviews that must identify required data, retrieval locations and testable optimization tasks. Review negative keywords for unintended exclusions in cross-border Search campaigns.
 metadata:
-  version: "2.2.0"
+  version: "2.3.0"
   category: "growth/paid-media"
 ---
 
@@ -69,3 +69,5 @@ metadata:
 遇到商品接口、离线线索或目标出价争议，查工具箱根目录的 docs/field-guide/paid.md。先识别供应商、接口版本、事件日期、目标与实际资格。输出重复、未匹配及待判的数量。禁止据单个教程调整预算。
 
 项目安装时从 .fde/toolbox-lock.json 的 bundle_root 定位上述文档。仅有单个技能副本时，保留待核验项，不假设参考包已经安装。
+
+跨境独立站 Search 点击多、询价少，准备加否定词或用付费词选题时，先做[否定词误伤与落地页复核](references/query-exclusion-review.md)。逐个列出会拦截的采购需求、可修复的页面缺口和无法归类的费用，再给出最小变更建议。

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "integrated_on": "2026-09-12",
-  "toolbox_version": "0.1.14",
+  "toolbox_version": "0.1.15",
   "base_commit": "61276ca7ce80d8d43ce932ae2d68a6dfe209e9ae",
   "history_complete": false,
   "original_sources_retained_outside_repository": true,
@@ -36,7 +36,9 @@
       },
       "field_guide_appendix": {
         "marker": "\n## 按需核查实务依据\n",
-        "sha256": "3b73dc45e08d7b3ba18b792bff9aba74a08f51a2db293d17f8d61c37b7a83bb7"
+        "sha256": "a97cee682612386448dca07cd8a8b4334984be25f1998feb9f0f9c4948fc7a26",
+        "base_version": "2.2.0",
+        "description_suffix": " Review negative keywords for unintended exclusions in cross-border Search campaigns."
       }
     },
     {
@@ -138,7 +140,9 @@
       "edits": "replace provisional classification line",
       "field_guide_appendix": {
         "marker": "\n## 按需核查实务依据\n",
-        "sha256": "7886e1ea6d5ef7cd49065ab9a0362854af3b926162a3c053dc8464283126b015"
+        "sha256": "f5a69fa524c33bbfde390d6dbe3a6ddea900a16457e221ba938dcf3dc54ae035",
+        "base_version": "1.1.0",
+        "description_suffix": "核查样品与量产分流、跨素材去重和待判商机对成本排序的影响。"
       }
     },
     {

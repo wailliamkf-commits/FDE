@@ -1,6 +1,8 @@
-# 品牌增长方法 v0.3.1
+# 品牌增长方法 v0.4.0
 
 目标：从「买到更多点击」升级为「持续获得可服务、有需求、能产生可持续贡献的人群」。本模块作为FDE的业务分析能力，使用 `skills/fde-brand-growth/SKILL.md`；独立于现有通用交付流程，不重建FDE，也不要求安装多个常驻Agent。
+
+跨境业务按当前问题进入。报价或打样停滞时查[采购阶段及反例](../skills/fde-brand-growth/references/b2b-rfq.md)。首单、广告费和待判项目能否支持追加投入，查[获客成本复算](../skills/fde-brand-growth/references/acquisition-cost.md)。
 
 ## 从第一轮项目到通用方法
 
