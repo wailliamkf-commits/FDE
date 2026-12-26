@@ -1,8 +1,8 @@
 ---
 name: meta-ads-diagnostics
-description: 诊断 Facebook／Instagram 等 Meta 付费广告到实际落地页的流量、内容承接、用户体验和商业结果；用于广告数据复盘、取数需求及商品或页面整改。支持电商购买与 B2B 询盘，不用于通用品牌战略或直接操作广告账户。
+description: 诊断 Facebook／Instagram 等 Meta 付费广告到实际落地页的流量、内容承接、用户体验和商业结果；用于广告数据复盘、取数需求及商品或页面整改。支持电商购买与 B2B 询盘，不用于通用品牌战略或直接操作广告账户。核查样品与量产分流、跨素材去重和待判商机对成本排序的影响。
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   category: "growth/paid-media"
 ---
 
@@ -73,3 +73,5 @@ metadata:
 比较素材、预算与转化前，查工具箱根目录的 docs/field-guide/paid.md。分开像素与服务端去重、归因窗口、链接点击口径、同一销售批次。若信号与业务结果冲突，先查源和退单。
 
 项目安装时从 .fde/toolbox-lock.json 的 bundle_root 定位上述文档。仅有单个技能副本时，保留待核验项，不假设参考包已经安装。
+
+按 `lead_id` 对账后，另核采购项目跨版本去重和归属。跨境批发获客出现“素材点击便宜、销售还没判完”或想把起订量放进开头时，读[素材筛选与待判询盘复核](references/lead-creative-review.md)。先检查样品买家是否被误筛，再算待判项目能否改变两版素材的成本排序。

@@ -1,8 +1,8 @@
 ---
 name: fde-brand-site
-description: Plan, build and improve brand websites across retail, custom orders, B2B leads, services, subscriptions and content businesses. Route from business-model discovery through competitors, content, visuals, SEO, organic growth and responsive interaction to verified release, using a current frontier planner to select execution models. Not for standalone ad diagnostics or autonomous production operations.
+description: Plan, build and improve brand websites for retail, custom orders, B2B leads, services, subscriptions and content. Cover competitor research, visuals, SEO/GEO, organic growth, responsive interaction, model selection and release checks. For cross-border stores, verify local terminology, market offers and SKU selection through checkout or RFQ. Not for standalone ad diagnostics or autonomous production operations.
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   category: "brand/storefront"
 ---
 
@@ -11,6 +11,8 @@ metadata:
 交付一条能解释、能选择、能行动的品牌旅程，不以页面数、图片数或动画数判定完整。本技能是跨行业方法，不是珠宝站模板：按业务模式改变内容对象、证据、转化和交付；保持用户已选平台与授权，不自授发布、改价、库存、支付、跟踪或客户联系权限。
 
 ## 定标与路由
+
+若只排查某笔跨境订单、翻译或询价差异，直接按下文的跨境分支核对，优先找交易断点。涉及实施、发布时再按相应流程验收。
 
 1. 开工先读[业务模式适配](references/business-adaptation.md)与[模型调度](references/model-orchestration.md)。建立业务配置并解析本轮可用的前沿思考模型，由其确定执行模型、工作包与验收；没有可核实路由不声称已切换。读取项目状态和设计约定，冻结目标、保留项、范围、风险、资源上限、验收与回退。
 2. 首次建站或定位有争议，读取[市场与竞品](references/market-competitors.md)；已有定位的局部修复只补相关证据。完成标准：每个关键品牌/页面决策有来源或明确假设，并保留竞争解释。
@@ -29,12 +31,14 @@ metadata:
 
 ## 特殊分支
 
+跨境独立站开新市场、翻译商品页、切换地区后选错规格或询价与页面不符时，读[多语言商品页与跨境下单核验](references/cross-border-storefront.md)。分开核对买家叫法、所选商品和目的地交易条件。排查交易问题时，交付一条可复现的购买或询价路径，标出第一处偏差与待核环节。
+
 需要当前标准/源出处时读取[官方依据](references/sources.md)并实时复核；其中阈值是参考，不是平台排名承诺。需要演练时使用[合成场景](assets/forward-cases.md)，其数据不可当作客户事实。
 
 与现有工具箱配合：增长约束交给可用的fde-brand-growth；访问问题用fde-connector-preflight；发布审查用fde-eval-release。未安装它们不阻塞本技能按参考文件工作，也不自动安装。
 
 ## 按需核查实务依据
 
-处理页面冲突、AI 可见性或多语种故障，查工具箱根目录的 docs/field-guide/search.md 与 queries.md。先给出查询、地区、设备和网址检查结果，保留意图不同的多页反例。商品与询价按 commerce.md 回查所选变体和实际受理记录。
+处理搜索页面冲突、AI 可见性或多语种索引故障，查工具箱根目录的 docs/field-guide/search.md 与 queries.md。先给出查询、地区、设备和网址检查结果，保留意图不同的多页反例。商品与询价按 commerce.md 回查所选变体和实际受理记录。
 
 项目安装时从 .fde/toolbox-lock.json 的 bundle_root 定位上述文档。仅有单个技能副本时，保留待核验项，不假设参考包已经安装。

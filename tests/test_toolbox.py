@@ -341,6 +341,12 @@ class BundleAndInstallTests(unittest.TestCase):
             run=subprocess.run([sys.executable,"-I","-B",str(skill/"scripts/audit_snapshot.py"),str(skill/"assets/snapshot.synthetic.json")],capture_output=True,text=True,cwd=root)
             self.assertEqual(run.returncode,0)
             self.assertEqual(json.loads(run.stdout)["business_verdict"],"NOT_ASSESSED")
+            for mode in ("retail", "rfq"):
+                fixture = skill / "assets" / (mode + ".synthetic.json")
+                run = subprocess.run([sys.executable, "-I", "-B", str(skill/"scripts/review_acquisition.py")],
+                                     input=fixture.read_bytes(), capture_output=True, cwd=root, timeout=10)
+                self.assertEqual(run.returncode, 0)
+                self.assertEqual(json.loads(run.stdout)["mode"], mode)
     def test_install_created_files_includes_lock(self):
         with tempfile.TemporaryDirectory() as source_dir,tempfile.TemporaryDirectory() as project_dir:
             source=Path(source_dir);project=Path(project_dir);payload=source/"payload.txt";payload.write_text("fixture")

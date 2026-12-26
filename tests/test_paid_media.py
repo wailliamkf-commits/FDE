@@ -14,7 +14,8 @@ sys.path.insert(0, str(ROOT / "tools"))
 import fde
 import install
 
-ADS = {"google-ads-diagnostics": "2.2.0", "meta-ads-diagnostics": "1.1.0"}
+ADS = {"google-ads-diagnostics": "2.3.0", "meta-ads-diagnostics": "1.2.0"}
+PREVIOUS = {"google-ads-diagnostics": "2.2.0", "meta-ads-diagnostics": "1.1.0"}
 
 
 class PaidMediaPackagingTests(unittest.TestCase):
@@ -115,9 +116,15 @@ class PaidMediaPackagingTests(unittest.TestCase):
                 self.assertEqual(content.count(marker), 1)
                 content, tail = content.split(marker)
                 self.assertEqual(hashlib.sha256((marker + tail).encode()).hexdigest(), guidance["sha256"])
+                name = Path(entry["path"]).parent.name
+                self.assertEqual(guidance["base_version"], PREVIOUS[name])
+                suffix = guidance["description_suffix"]
+                self.assertTrue(content.splitlines()[2].endswith(suffix))
+                content = content.replace(suffix + "\nmetadata:", "\nmetadata:", 1)
+                content = content.replace(f'version: "{ADS[name]}"', f'version: "{PREVIOUS[name]}"', 1)
             appendix = entry.get("local_appendix")
             if appendix:
-                self.assertEqual(appendix["version"], ADS["google-ads-diagnostics"])
+                self.assertEqual(appendix["version"], PREVIOUS["google-ads-diagnostics"])
                 self.assertEqual(content.count(appendix["marker"]), 1)
                 original, tail = content.split(appendix["marker"], 1)
                 extension = appendix["marker"] + tail

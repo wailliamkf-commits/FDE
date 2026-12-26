@@ -1,0 +1,10 @@
+{
+  "mode": "rfq", "evidence": "synthetic", "market": "IE", "currency": "EUR",
+  "start": "2026-10-01", "end": "2026-10-31", "as_of": "2026-11-20",
+  "same_cohort": true, "deduplicated": true, "complete": true,
+  "spend": 240, "leads": 24, "qualified": 4, "pending": 8,
+  "benchmark": {
+    "mature_and_comparable": true, "qualified": 50, "won": 10,
+    "allowance_per_win": 180, "screen_per_lead": 1, "followup_per_qualified": 3
+  }
+}

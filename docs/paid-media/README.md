@@ -1,15 +1,15 @@
 # 付费媒体诊断：Google Ads 与 Meta
 
-本模块把已提供的两份本地内容包接入 FDE 的「增长与经营 → 付费媒体」。当前工具箱版本见 [catalog](../../catalog.json)；技能内容版本分别为 Google 2.2.0、Meta 1.1.0。两者都交付诊断与可审阅任务，不是自动投放服务。
+本模块把已提供的两份本地内容包接入 FDE 的「增长与经营 → 付费媒体」。当前工具箱版本见 [catalog](../../catalog.json)；技能内容版本分别为 Google 2.3.0、Meta 1.2.0。两者都交付诊断与可审阅任务，不是自动投放服务。
 
-[投流与测量实务](../field-guide/paid.md)提供合格询盘、去重和平台变动核查。两份技能末尾的实务导航单独记录摘要，导入正文和旧附录仍逐层按原摘要核验。
+[投流与测量实务](../field-guide/paid.md)提供合格询盘、去重和平台变动核查。实务导航单独记录摘要。核验时先移除描述增补并还原上一版版本号，再逐层比对历史附录和导入正文的原始摘要。
 
 ## 选一个入口
 
 | 要解决的问题 | 技能入口 | 随附内容 |
 |---|---|---|
-| 搜索意图、商品广告、购买目标口径、实际 URL 与页面承接 | [Google Ads](../../skills/google-ads-diagnostics/SKILL.md) | 16 类数据入口、12 类问题、8 份参考资料、4 张空白任务表及5个历史复核合成情境 |
-| Meta 素材承诺、平台/版位、目录多 URL、网站或原生表单质量 | [Meta Ads](../../skills/meta-ads-diagnostics/SKILL.md) | 14 类数据入口、16 条指标规则、17 类问题、3 份参考资料、1 张整改任务表 |
+| 搜索意图、商品广告、购买目标口径、实际 URL 与页面承接 | [Google Ads](../../skills/google-ads-diagnostics/SKILL.md) | 16 类数据入口、12 类问题、9 份参考资料（含[否定词核对](../../skills/google-ads-diagnostics/references/query-exclusion-review.md)）、4 张空白任务表及5个历史复核合成情境 |
+| Meta 素材承诺、平台/版位、目录多 URL、网站或原生表单质量 | [Meta Ads](../../skills/meta-ads-diagnostics/SKILL.md) | 14 类数据入口、16 条指标规则、17 类问题、4 份参考资料（含[素材与待判项目](../../skills/meta-ads-diagnostics/references/lead-creative-review.md)）、1 张整改任务表 |
 | 跨渠道阶段、需求验证、资源与增长约束 | [品牌增长](../../skills/fde-brand-growth/SKILL.md) | 统筹决策；需要渠道细节时再选择专项 |
 
 沿用仓库平铺的 `skills/<name>/`，不新建一套分层安装机制。两项广告技能的基础资料均在各自目录内；可单独接收完整技能目录。目录分类是检索元数据，不是宿主权限配置。

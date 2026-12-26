@@ -1,4 +1,4 @@
-# FDE Delivery Toolbox · 0.1.14
+# FDE Delivery Toolbox · 0.1.15
 
 正式交付仓库：https://github.com/wailliamkf-commits/FDE 。本仓库从审查后的文件快照建立独立根提交，不继承其他仓库的 Git 历史。交付不要求在维护者账户安装、不要求商店上架，也不要求升级团队账户。接收与验收见 `docs/REPOSITORY_DELIVERY.md`；只有需要原生安装时才阅读 `docs/INSTALL_AND_WORK.md`。
 
@@ -6,6 +6,17 @@
 它是跨项目的通用方法层，不存放任何真实客户数据、凭据、现行生产配置或岗位截图原件。
 
 **先读 `START_HERE.md`；只选择当前任务需要的技能，不先搭建万能 Agent 平台。**
+
+## 跨境独立站排查
+
+| 现在遇到什么 | 对应技能和可复用结果 |
+|---|---|
+| 换语言后同一规格报出不同数量 | [建站](skills/fde-brand-site/references/cross-border-storefront.md)分开切换目的地、语言与规格，沿订单或询价找首个差异 |
+| 搜索有点击，AI 却把打样条件当量产承诺 | [SEO 与 GEO](skills/fde-brand-site/references/discovery-growth.md)用只改一个条件的两道问题复测，记录引用与事实错误 |
+| Google 搜索广告花费高，想加否定词 | [Google Ads](skills/google-ads-diagnostics/references/query-exclusion-review.md)列出命中额、可能误伤的采购用语及未归类费用 |
+| Meta 询盘便宜，销售还没判完 | [Meta Ads](skills/meta-ads-diagnostics/references/lead-creative-review.md)算成本范围，检查样品买家是否被误筛 |
+| 降价仍拿不到订单，或寄样后没有试单 | [品牌增长](skills/fde-brand-growth/references/b2b-rfq.md)核换供成本、买方评审和到期试单率 |
+| 零售首单赔钱，或批发获客成本不明 | [离线复算](skills/fde-brand-growth/references/acquisition-cost.md)用两份合成数据演练，再按同一市场、币种和批次填数 |
 
 ## 从搜索、投流到外贸成交
 
@@ -111,7 +122,7 @@ python3 tools/install.py --project /ABSOLUTE/EXISTING/PROJECT \
 
 参考资料核验日期：2026-09-08。`docs/SOURCES.md` 保存公开来源。插件结构校验、Work 管理员导入、GitHub 上传和真实项目验证分别记录，不合并为“已部署”。
 
-## 品牌增长模块 v0.3.1
+## 品牌增长模块 v0.4.0
 
 新增市场/竞品/用户研究、广告与SEO交接、活动承诺及定制询盘闭环，见 [会议补充与验证](docs/GROWTH_MEETING_UPGRADE.md)。
 
@@ -119,9 +130,9 @@ python3 tools/install.py --project /ABSOLUTE/EXISTING/PROJECT \
 
 ## 付费媒体诊断模块
 
-[使用与溯源索引](docs/paid-media/README.md)说明两项广告技能的分类、版本、数据需求与验证边界。Google Ads 内容 v2.2.0、Meta 内容 v1.1.0 都可独立按文件使用；只在需要原生安装时按现有安装流程选择对应技能。没有新增广告 API、自动预算操作或必装插件。
+[使用与溯源索引](docs/paid-media/README.md)说明两项广告技能的分类、版本、数据需求与验证边界。Google Ads 内容 v2.3.0、Meta 内容 v1.2.0 都可独立按文件使用；只在需要原生安装时按现有安装流程选择对应技能。没有新增广告 API、自动预算操作或必装插件。
 
-## 跨行业品牌网站模块 v1.0.0
+## 跨行业品牌网站模块 v1.1.0
 
 [客户使用入口](docs/BRAND_SITE.md)：零售、定制、B2B、服务预约、订阅和内容业务按模式选择对象、页面、视觉证据、转化与验收，不沿用某一客户的行业设定。包含五张可填写工作表、官方依据和合成演练。前沿思考模型负责定向与选择执行模型；每批次核验实际可用能力，不锁死代际名称。本包提供调度方法，**不包含自动模型切换服务或生产执行器**。
 

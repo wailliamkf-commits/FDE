@@ -1,0 +1,8 @@
+{
+  "mode": "retail", "evidence": "synthetic", "market": "IE", "currency": "EUR",
+  "start": "2026-09-01", "end": "2026-09-30", "as_of": "2026-12-10",
+  "same_cohort": true, "deduplicated": true, "complete": true, "settled": true,
+  "spend": 200, "customers": 10, "net_revenue": 800, "goods": 380,
+  "fulfillment": 150, "payment_fees": 25, "return_costs": 35,
+  "other_variable": 10, "other_acquisition": 20, "reserve": 40
+}
